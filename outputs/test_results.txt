@@ -1,0 +1,23 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.13.9, pytest-8.4.2, pluggy-1.5.0 -- /opt/anaconda3/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/mymacbook/Downloads/LAB | API and Integration Patterns 
+plugins: anyio-4.10.0
+collecting ... collected 14 items
+
+test_summarizer.py::TestCostTracker::test_track_request PASSED           [  7%]
+test_summarizer.py::TestCostTracker::test_get_summary PASSED             [ 14%]
+test_summarizer.py::TestCostTracker::test_budget_check PASSED            [ 21%]
+test_summarizer.py::TestReliabilityHelpers::test_backoff_without_jitter PASSED [ 28%]
+test_summarizer.py::TestReliabilityHelpers::test_circuit_breaker_opens_after_threshold PASSED [ 35%]
+test_summarizer.py::TestReliabilityHelpers::test_circuit_breaker_resets_on_success PASSED [ 42%]
+test_summarizer.py::TestTokenCounting::test_count_tokens PASSED          [ 50%]
+test_summarizer.py::TestNewsAPI::test_fetch_top_headlines PASSED         [ 57%]
+test_summarizer.py::TestLLMProviders::test_ask_openai PASSED             [ 64%]
+test_summarizer.py::TestLLMProviders::test_ask_anthropic PASSED          [ 71%]
+test_summarizer.py::TestLLMProviders::test_fallback_from_openai_to_anthropic PASSED [ 78%]
+test_summarizer.py::TestNewsSummarizer::test_initialization PASSED       [ 85%]
+test_summarizer.py::TestNewsSummarizer::test_summarize_article PASSED    [ 92%]
+test_summarizer.py::TestNewsSummarizer::test_openai_summary_fallback PASSED [100%]
+
+============================== 14 passed in 4.26s ==============================

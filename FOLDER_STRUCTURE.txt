@@ -1,0 +1,21 @@
+news-summarizer-lab/
+├── .env.example
+├── .gitignore
+├── README.md
+├── lab_summary.md
+├── requirements.txt
+├── config.py
+├── reliability.py
+├── news_api.py
+├── llm_providers.py
+├── summarizer.py
+├── test_summarizer.py
+├── main.py
+├── notebooks/
+│   └── news_summarizer_lab.ipynb
+├── outputs/
+│   └── .gitkeep
+├── screenshots/
+│   └── .gitkeep
+└── scripts/
+    └── check_environment.py
